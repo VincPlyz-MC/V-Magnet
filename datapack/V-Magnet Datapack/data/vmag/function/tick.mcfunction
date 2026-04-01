@@ -1,0 +1,1 @@
+execute as @a[scores={magnet_settings=1..}] run function vmag:magnet_settings

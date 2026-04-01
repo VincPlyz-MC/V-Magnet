@@ -16,10 +16,10 @@ jobs:
       - name: Create Zips
         run: |
           # 1. Resource Pack erstellen
-          cd "resourcepack/V-Paxels Resourcepack" && zip -r "../../V-Paxels-ResourcePack.zip" . && cd ../..
+          cd "resourcepack/V-Magnet Resourcepack" && zip -r "../../V-Magnet-ResourcePack.zip" . && cd ../..
           
           # 2. Datapack erstellen
-          cd "datapack/V-Paxel's Datapack" && zip -r "../../V-Paxels-Datapack.zip" . && cd ../..
+          cd "datapack/V-Magnet Datapack" && zip -r "../../V-Magnet-Datapack.zip" . && cd ../..
 
       - name: Publish to Modrinth
         uses: cloudnode-pro/modrinth-publish@v2.3.2
@@ -28,29 +28,29 @@ jobs:
           token: ${{ secrets.MODRINTH_TOKEN }}
 
           # Project ID
-          project: 4Xz13iKF
+          project: vMzITKJ8
 
           # The version number (from tag, e.g., v1.1)
           version: "${{ github.ref_name }}"
 
           # The title of the version on Modrinth
-          name: "V-Paxels ${{ github.ref_name }}"
+          name: "${{ github.ref_name }}"
           
           # 'release', 'beta', or 'alpha'
           channel: release
           
           # List both files
           files: |-
-            V-Paxels-Datapack.zip
-            V-Paxels-ResourcePack.zip
+            V-Magnet-Datapack.zip
+            V-Magnet-ResourcePack.zip
           
           # Define which file is which
           # Format: filename=type
           file-types: |-
-            V-Paxels-ResourcePack.zip=required-resource-pack
+            V-Magnet-ResourcePack.zip=required-resource-pack
           
           # Sets the Datapack as the main download button
-          primary-file: "V-Paxels-Datapack.zip"
+          primary-file: "V-Magnet-Datapack.zip"
 
           loaders: |-
             minecraft

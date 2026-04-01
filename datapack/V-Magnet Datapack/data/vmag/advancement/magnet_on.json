@@ -1,0 +1,20 @@
+{
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:using_item",
+        "conditions": {
+          "item": {
+            "items": "minecraft:poisonous_potato",
+            "components": {
+              "minecraft:item_model": "vmag:magnet",
+              "minecraft:enchantments": {}
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "vmag:magnet_on"
+    }
+  }
+  
