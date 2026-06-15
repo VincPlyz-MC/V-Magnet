@@ -20,9 +20,16 @@
   "effects": {
     "minecraft:tick": [
       {
+        "requirements": {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:player"
+          }
+        },
         "effect": {
           "type": "minecraft:run_function",
-          "function": "vmag:magnet_run"
+          "function": "vmag:player/magnet_run"
         }
       }
     ]

@@ -1,1 +1,0 @@
-function vmag:magnet with storage vmag:magnet.effect

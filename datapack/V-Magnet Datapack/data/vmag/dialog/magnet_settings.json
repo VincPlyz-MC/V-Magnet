@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "V-Magnet Settings",
+  "external_title": "Player Magnet Settings",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": ""
+  },
+  "inputs": [
+    {
+      "type": "minecraft:number_range",
+      "key": "magnet",
+      "label": "Player Magnet Range",
+      "start": 0,
+      "end": 30,
+      "step": 1,
+      "initial": 5
+    }
+  ],
+  "exit_action": {
+    "label": "Exit"
+  },
+  "actions": [
+    {
+      "label": "Submit",
+      "tooltip": {
+        "text": ""
+      },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "/data modify storage vmag:magnet.effect magnet set value $(magnet)"
+      }
+    }
+  ]
+}

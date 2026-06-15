@@ -1,0 +1,37 @@
+{
+  "description": "Pulls Items towards an Armor Stand",
+  "supported_items": "minecraft:poisonous_potato",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "offhand",
+    "mainhand",
+    "head"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "requirements": {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:armor_stand"
+          }
+        },
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "vmag:armor_stand/as_magnet_run"
+        }
+      }
+    ]
+  }
+}

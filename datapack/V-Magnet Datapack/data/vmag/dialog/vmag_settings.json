@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:dialog_list",
+  "title": "V-Magnet Settings",
+  "external_title": "V-Magnet Settings",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": ""
+  },
+  "inputs": [],
+  "exit_action": {
+    "label": "Exit"
+  },
+  "dialogs": [
+    "vmag:magnet_settings",
+    "vmag:as_magnet_settings"
+  ]
+}

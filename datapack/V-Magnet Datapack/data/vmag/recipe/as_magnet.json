@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "R L",
+    "R L",
+    "RIL"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "I": "minecraft:iron_block",
+    "L": "minecraft:lapis_lazuli"
+  },
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "count": 1,
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:item_model": "vmag:as_magnet",
+      "minecraft:tooltip_style": "vmag:custom",
+      "minecraft:item_name": {
+        "text": "Armor Stand Magnet",
+        "color": "#4A7AFF",
+        "shadow_color": -16775086,
+        "bold": true
+      },
+      "minecraft:enchantment_glint_override": false,
+      "minecraft:rarity": "common",
+      "minecraft:enchantments": {
+        "vmag:as_magnet": 1
+      },
+      "minecraft:custom_data": {},
+      "minecraft:equippable": {
+        "slot": "head",
+        "swappable": true
+      },
+      "!minecraft:consumable": {}
+    }
+  }
+}

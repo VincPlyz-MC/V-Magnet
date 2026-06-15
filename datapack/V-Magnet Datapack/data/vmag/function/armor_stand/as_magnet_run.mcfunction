@@ -1,0 +1,1 @@
+function vmag:armor_stand/magnet with storage vmag:as.magnet.effect

@@ -1,1 +1,0 @@
-#give @p poisonous_potato[max_stack_size=1,item_name='{"bold":true,"color":"#4A7AFF","text":"Magnet"}',lore=['{"text":"Pulls Items towards you"}'],rarity="common",item_model="vmag:magnet",enchantments={levels:{"vmag:magnet":1},show_in_tooltip:false},enchantment_glint_override=false] 1
